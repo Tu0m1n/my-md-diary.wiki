@@ -39,7 +39,7 @@ Nom du fichier (sans .gpg) : 2025-04-24_0147_secret
 Déchiffrement...
 gpg: AES256.CFB encrypted data
 gpg: encrypted with 1 passphrase
-On faait un test d’encryption ???
+On fait un test d’encryption ???
 ```
 
 ---
