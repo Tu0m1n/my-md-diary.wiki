@@ -1,4 +1,4 @@
-# Bienvenue dans My MD Diary
+# Bienvenue dans My Markdown Diary
 
 *Un journal Markdown nomade, chiffré et poétique.*
 
