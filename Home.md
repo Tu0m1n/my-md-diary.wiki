@@ -1,4 +1,4 @@
-# Bienvenue dans My Markdown Diary
+# My Markdown Diary
 
 *Un journal Markdown nomade, chiffré et poétique.*
 
