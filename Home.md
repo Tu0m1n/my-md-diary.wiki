@@ -1,59 +1,91 @@
-# My Markdown Diary
+# 🐇🌕 My Markdown Diary 🥚❤️ — Journal Nomade en Bash
 
-*Un journal Markdown nomade, chiffré et poétique.*
+Bienvenue dans **My Markdown Diary**, alias `mmdd.sh`, un petit compagnon de terminal pour celles et ceux qui aiment écrire, penser, documenter… en Markdown.
 
----
+Ce script Bash permet de tenir un journal personnel **simple, structuré, et chiffrable** :
 
-## 🌱 Pourquoi ce projet ?
+- ✍️ Écriture libre et fluide
+- 🔐 Chiffrement automatique des notes sensibles
+- 🧠 Aide-mémoire quotidien, rapide à consulter
+- ⭐ Favoris, tags, recherche, export…
+- 🧭 100% nomade, fonctionne sur Linux, WSL, Termux
+- 🥷 Avec la bénédiction d’un lapin ninja, sous la lune, cœur en or et œuf de Pâques 🍳
 
-Parce que certaines pensées méritent mieux que l’oubli.  
-Parce que les mots sont faits pour revenir, se relire, se relier.  
-Parce que la simplicité d’un fichier `.md`, combinée à la puissance du terminal, permet de confier l’instant **sans distraction, sans réseau, sans nuage**.
-
----
-
-## 📘 Sommaire
-
-### ✍️ Écriture & gestion
-- [✍️ Écrire et éditer une note](Ecrire-et-editer-une-note)
-- [⭐ Ajouter un favori](Ajouter-un-favori)
-- [🗑️ Supprimer une note](Supprimer-une-note)
-
-### 🔐 Sécurité & confidentialité
-- [🔐 Chiffrer une note](Chiffrer-une-note)
-- [🔓 Déchiffrer une note](Dechiffrer-une-note)
-
-### 🔍 Exploration & mémoire
-- [🔍 Rechercher une note](Rechercher-une-note)
-- [🎲 Lire une note aléatoire](Lire-une-note-aleatoire)
-- [📊 Statistiques](Statistiques)
-
-### 🧰 Outils & export
-- [📤 Exporter les notes](Exporter-les-notes)
-- [🧼 Corriger les apostrophes](Corriger-les-apostrophes)
-- [🔄 Synchroniser avec Git](Synchroniser-avec-Git)
-
-### 🫱 Participer
-- [🤝 Contribuer](Contribuer)
+> Il s’installe en une commande, fonctionne partout, et n’exige aucun compte ni service tiers.
 
 ---
 
-## 📦 Structure des fichiers
+## 🌱 Principales fonctionnalités
 
-Tous les fichiers sont enregistrés dans un seul dossier :
-
-- `~/documents/notes/` (Linux)
-- `/mnt/c/Users/.../Documents/notes/` (WSL)
-
-Ce répertoire contient :
-- les notes journalières : `YYYY-MM-DD.md`
-- les notes chiffrées : `YYYY-MM-DD_HHMM_secret.gpg`
-- les favoris : copies nommées `XXX_fav.md`
+| Commande         | Utilité principale                                 |
+|------------------|----------------------------------------------------|
+| `-e, --edit`     | Éditer le journal du jour                         |
+| `-t, --tag`      | Ajouter une note taggée                           |
+| `-s, --star`     | Marquer une note comme favorite (_fav.md)         |
+| `-E, --encrypt`  | Chiffrer une note sensible                        |
+| `-D, --decrypt`  | Déchiffrer une note GPG                           |
+| `-d, --delete`   | Supprimer ou vider un fichier .md                |
+| `-f, --search`   | Rechercher une expression                         |
+| `-r, --random`   | Lire une note aléatoire                           |
+| `-a, --stats`    | Afficher le nombre de notes, lignes, mots         |
+| `-x, --export`   | Exporter les notes au format txt/html/json        |
+| `-y, --sync`     | Synchroniser le journal avec Git                  |
+| `-z, --doctor`   | Diagnostic de l’environnement                     |
 
 ---
 
-## 🐇 Auteur
+## 🔧 Configuration rapide
 
-Un ninja poète du terminal.  
-Un bricoleur du mot et de la mémoire.  
-Un humain qui parle à une IA et reçoit un script en retour.
+Tout est paramétrable depuis `~/.mmddrc` :
+
+```bash
+DIARY_EDITOR="vim"         # Ou zettlr, nano, etc.
+# PASSPHRASE="..."         # Pour automatiser le chiffrement
+```
+
+Voir la page dédiée : [Configuration du fichier .mmddrc](./Configuration-mmddrc)
+
+---
+
+## 📚 Wiki
+
+Chaque fonction possède sa page dédiée :
+
+- [Écrire une note](./Ecrire-une-note) — mode libre, multiligne
+- [Ajouter un favori](./Ajouter-un-favori)
+- [Chiffrer une note](./Chiffrer-une-note)
+- [Déchiffrer une note](./Dechiffrer-une-note)
+- [Lire une note aléatoire](./Lire-une-note-aleatoire)
+- [Rechercher une note](./Rechercher-une-note)
+- [Supprimer une note](./Supprimer-une-note)
+- [Synchroniser avec Git](./Synchroniser-avec-Git)
+- [Diagnostic du système](./Diagnostic-du-systeme)
+- [Configuration du fichier .mmddrc](./Configuration-mmddrc)
+
+---
+
+## 📥 Installation
+
+```bash
+git clone https://github.com/Tu0m1n/my-md-diary.git
+cd my-md-diary
+chmod +x mmdd.sh
+cp .mmddrc ~/.mmddrc
+```
+
+Et lancez :
+```bash
+./mmdd.sh "Ceci est ma première note !"
+```
+
+---
+
+## ❤️ Philosophie
+
+> Un outil d’écriture qui respecte vos silences.  
+> Un espace de réflexion qui tient dans un terminal.  
+> Une mémoire que vous contrôlez, chez vous, hors-ligne.  
+> Et un compagnon 🥷 discret, 🌕 rêveur, ❤️ tendre, qui cache peut-être un 🥚 dans son terminal.
+
+Fait avec tendresse par [Tu0m1n](https://github.com/Tu0m1n).
+
