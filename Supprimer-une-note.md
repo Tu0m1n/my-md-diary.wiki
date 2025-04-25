@@ -39,8 +39,8 @@ Supprimera le fichier `2025-04-23.md` de ton répertoire `~/documents/notes/`.
 ## ❓ Que peut-on supprimer ?
 
 - Une note journalière (`YYYY-MM-DD.md`)
-- Un favori (`*_fav.md`)
-- Une note chiffrée (`*_secret.gpg`)  
+- Un favori (`*fav.md`)
+- Une note chiffrée (`*md.gpg`)  
   *(attention à bien préciser l’extension)*
 
 ---
