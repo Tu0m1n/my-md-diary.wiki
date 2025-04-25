@@ -1,7 +1,7 @@
 # 🔐 Chiffrer une note
 
 Certaines pensées sont plus sensibles.  
-Pour ces cas-là, **My MD Diary** permet d’ajouter une note **chiffrée**, lisible uniquement avec ta clé GPG.
+Pour ces cas-là, **My Markdown Diary** permet d’ajouter une note **chiffrée**, lisible uniquement avec ta clé GPG.
 
 ---
 
@@ -15,13 +15,13 @@ Pour ces cas-là, **My MD Diary** permet d’ajouter une note **chiffrée**, lis
 ## 🚀 Commande rapide
 
 ```bash
-./my-md-diary.sh --secure "Ma pensée secrète du jour..."
+./my-md-diary.sh --encrypt "Ma pensée secrète du jour..."
 ```
 
 ou avec l’alias court :
 
 ```bash
-./my-md-diary.sh -c "Texte confidentiel"
+./my-md-diary.sh -E "Texte confidentiel"
 ```
 
 ---
