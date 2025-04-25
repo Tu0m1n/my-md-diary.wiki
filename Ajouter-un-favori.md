@@ -25,12 +25,12 @@ ou plus court :
 
 - Elle crée une **copie** du fichier `.md`
 - Dans le **même dossier**
-- Avec le suffixe `_fav` dans le nom du fichier
+- Avec le suffixe `.fav` dans le nom du fichier
 
 Par exemple :
 
 ```bash
-2025-04-23.md → 2025-04-23_fav.md
+2025-04-23.md → 2025-04-23.fav.md
 ```
 
 ---
