@@ -1,7 +1,7 @@
 # 🗑️ Supprimer une note
 
 Parfois, une note n’a plus lieu d’être.  
-Que ce soit une erreur, un test, ou une pensée que l’on souhaite effacer, My MD Diary permet une suppression simple et ciblée.
+Que ce soit une erreur, un test, ou une pensée que l’on souhaite effacer, My Markdown Diary permet une suppression simple et ciblée.
 
 ---
 
@@ -15,13 +15,13 @@ La note est **supprimée du système de fichiers**.
 ## 🛠️ Commande
 
 ```bash
-./my-md-diary.sh --delete nom_du_fichier.md
+./mmdd.sh --delete nom_du_fichier.md
 ```
 
 ou version courte :
 
 ```bash
-./my-md-diary.sh -d nom_du_fichier.md
+./mmdd.sh -d nom_du_fichier.md
 ```
 
 ---
@@ -29,10 +29,10 @@ ou version courte :
 ## 🔎 Exemple
 
 ```bash
-./my-md-diary.sh -d 2025-04-23.md
+./mmdd.sh -d 2025-04-23.md
 ```
 
-Supprimera le fichier `2025-04-23.md` de ton répertoire `~/documents/notes/`.
+Supprimera le fichier `2025-04-23.md` de ton répertoire `~/notes/`.
 
 ---
 
