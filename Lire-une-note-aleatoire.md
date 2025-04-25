@@ -1,20 +1,20 @@
 # 🎲 Lire une note aléatoire
 
 Besoin d’inspiration ? Envie de te surprendre ?  
-My MD Diary peut piocher une note au hasard dans ton journal.
+My Markdown Diary peut piocher une note au hasard dans ton journal.
 
 ---
 
 ## 🚀 Commande
 
 ```bash
-./my-md-diary.sh --random
+./mmdd.sh --random
 ```
 
 ou plus court :
 
 ```bash
-./my-md-diary.sh -r
+./mmdd.sh -r
 ```
 
 ---
