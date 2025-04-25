@@ -46,23 +46,20 @@ DIARY_EDITOR="vim"         # Ou zettlr, nano, etc.
 Voir la page dédiée : [Configuration du fichier .mmddrc](./Configuration-mmddrc)
 
 ---
-<html>
-<body>
-<!--StartFragment--><h2 data-pm-slice="1 3 []"><span>🌕 Menu du dojo — à la façon d’un journal nomade 🐇✨</span></h2>
-🥋 Rituel | 📘 Page
--- | --
-✍️ 1. Commencer à écrire | Écrire une note
-🏷️ 2. Marquer ses pensées | Ajouter un favori · Tag (via -t)
-🔐 3. Protéger le secret | Chiffrer une note · Déchiffrer une note
-🌀 4. Retrouver le fil | Rechercher une note · Lire une note aléatoire
-🗑️ 5. Nettoyer avec soin | Supprimer une note
-🧪 6. Vérifier son monde | Diagnostic système
-🔁 7. Transmettre et sauvegarder | Synchroniser avec Git
-🧘 8. Préparer son espace | Configurer .mmddrc
 
-<!--EndFragment-->
-</body>
-</html>
+## 🌕 Menu du dojo — à la façon d’un journal nomade 🐇✨
+
+| 🥋 Rituel | 📘 Page |
+|----------|--------|
+| ✍️ 1. Commencer à écrire | [Écrire une note](./Ecrire-une-note) |
+| 🏷️ 2. Marquer ses pensées | [Ajouter un favori](./Ajouter-un-favori) · [Tag (via `-t`)](./Ecrire-une-note) |
+| 🔐 3. Protéger le secret | [Chiffrer une note](./Chiffrer-une-note) · [Déchiffrer une note](./Dechiffrer-une-note) |
+| 🌀 4. Retrouver le fil | [Rechercher une note](./Rechercher-une-note) · [Lire une note aléatoire](./Lire-une-note-aleatoire) |
+| 🗑️ 5. Nettoyer avec soin | [Supprimer une note](./Supprimer-une-note) |
+| 🧪 6. Vérifier son monde | [Diagnostic système](./Diagnostic-du-systeme) |
+| 🔁 7. Transmettre et sauvegarder | [Synchroniser avec Git](./Synchroniser-avec-Git) |
+| 🧘 8. Préparer son espace | [Configurer `.mmddrc`](./Configuration-mmddrc) |
+
 ---
 
 ## 📥 Installation
