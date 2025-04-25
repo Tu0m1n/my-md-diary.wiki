@@ -1,5 +1,4 @@
-# 🐇 = My Markdown Diary = 🥚 
-# 🌕 Journal Nomade en Bash ❤️
+# 🐇 My Markdown Diary = Journal Nomade en Bash ❤️
 
 Bienvenue dans **My Markdown Diary**, alias `mmdd.sh`, un petit compagnon de terminal pour celles et ceux qui aiment écrire, penser, documenter… en Markdown.
 
