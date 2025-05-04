@@ -8,13 +8,13 @@ La commande **--search** permet d’explorer toutes tes notes en un clin d’œi
 ## 🚀 Commande
 
 ```bash
-./my-md-diary.sh --search
+./mmdd.sh --search
 ```
 
 ou plus court :
 
 ```bash
-./my-md-diary.sh -f
+./mmdd.sh -f
 ```
 
 ---
@@ -52,7 +52,7 @@ Seuls les fichiers `.md` sont inclus (pas les `.gpg` ni les favoris).
 ## ✨ Exemples
 
 ```
-./my-md-diary.sh -f
+./mmdd.sh -f
 → Expression à rechercher : lecture
 ```
 
