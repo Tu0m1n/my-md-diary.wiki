@@ -20,7 +20,7 @@ L’écriture libre est la fonctionnalité la plus simple et la plus naturelle d
 Dans ton terminal, il suffit d’exécuter :
 
 ```bash
-./my-md-diary.sh
+./mmdd.sh
 ```
 
 > Sans argument, le script entre en **mode libre**.
