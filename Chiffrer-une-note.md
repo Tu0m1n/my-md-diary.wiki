@@ -15,13 +15,13 @@ Pour ces cas-là, **My Markdown Diary** permet d’ajouter une note **chiffrée*
 ## 🚀 Commande rapide
 
 ```bash
-./my-md-diary.sh --encrypt "Ma pensée secrète du jour..."
+./mmdd.sh --encrypt "Ma pensée secrète du jour..."
 ```
 
 ou avec l’alias court :
 
 ```bash
-./my-md-diary.sh -E "Texte confidentiel"
+./mmdd.sh -E "Texte confidentiel"
 ```
 
 ---
@@ -54,7 +54,7 @@ Dans le même répertoire que les autres :
 Utilise :
 
 ```bash
-./my-md-diary.sh --decrypt
+./mmdd.sh --decrypt
 ```
 
 Tu seras invité à choisir un fichier `.gpg`, et GPG te demandera la phrase de passe si nécessaire.
