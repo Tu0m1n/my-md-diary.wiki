@@ -8,13 +8,13 @@ La commande **--star** permet de marquer une note `.md` comme **favori**, en crÃ
 ## ðŸš€ Commande rapide
 
 ```bash
-./my-md-diary.sh --star nom_du_fichier.md
+./mmdd.sh --star nom_du_fichier.md
 ```
 
 ou plus court :
 
 ```bash
-./my-md-diary.sh -s nom_du_fichier.md
+./mmdd.sh -s nom_du_fichier.md
 ```
 
 > Le fichier doit exister dans ton dossier de notes.
