@@ -8,13 +8,13 @@ Voici comment la retrouver, la relire, **en toute sécurité**.
 ## 🚀 Commande
 
 ```bash
-./my-md-diary.sh --decrypt
+./mmdd.sh --decrypt
 ```
 
 ou plus court :
 
 ```bash
-./my-md-diary.sh -D
+./mmdd.sh -D
 ```
 
 ---
